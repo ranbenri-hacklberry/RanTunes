@@ -94,4 +94,7 @@ gcloud run deploy rantunes-server --image gcr.io/YOUR_PROJECT/rantunes-server --
 ```
 
 ## License
-MIT
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2026 Ran Ben Ari
